@@ -372,8 +372,6 @@
                   upstream="refs/heads/lineage-24.0" dest-branch="refs/heads/lineage-24.0" />
   <extend-project name="LineageOS/android_packages_inputmethods_LeanbackIME" path="packages/inputmethods/LeanbackIME" revision="cdcc22e5e83b52b278ec7e71edc1d89dc673ebb5"
                   upstream="refs/heads/lineage-24.0" dest-branch="refs/heads/lineage-24.0" />
-  <extend-project name="LineageOS/android_packages_modules_Bluetooth" path="packages/modules/Bluetooth" revision="0a8ed94208f86cf0fc036b35841fac43ee84c770"
-                  upstream="refs/heads/lineage-24.0" dest-branch="refs/heads/lineage-24.0" />
   <extend-project name="LineageOS/android_packages_modules_Connectivity" path="packages/modules/Connectivity" revision="7c04d866538e6f689823b769fb5c1e614ca0e295"
                   upstream="refs/heads/lineage-24.0" dest-branch="refs/heads/lineage-24.0" />
   <extend-project name="LineageOS/android_packages_modules_ImsMedia" path="packages/modules/ImsMedia" revision="aa3e6c5f070238cae1ec05d9997e6ac021a1e22e"
