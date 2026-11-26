@@ -312,8 +312,6 @@
                   upstream="refs/heads/lineage-24.0" dest-branch="refs/heads/lineage-24.0" />
   <extend-project name="LineageOS/android_packages_apps_DeskClock" path="packages/apps/DeskClock" revision="bab0cdeafd94c39d98aea553947782b9c68c5e53"
                   upstream="refs/heads/lineage-24.0" dest-branch="refs/heads/lineage-24.0" />
-  <extend-project name="LineageOS/android_packages_apps_Dialer" path="packages/apps/Dialer" revision="3b9a8e35d2bc2c804ee1c64f9b291630a00e333d"
-                  upstream="refs/heads/lineage-24.0" dest-branch="refs/heads/lineage-24.0" />
   <extend-project name="LineageOS/android_packages_apps_DocumentsUI" path="packages/apps/DocumentsUI" revision="7f7e65f7600b181647d52aa869290ad63372d169"
                   upstream="refs/heads/lineage-24.0" dest-branch="refs/heads/lineage-24.0" />
   <extend-project name="LineageOS/android_packages_apps_EmergencyInfo" path="packages/apps/EmergencyInfo" revision="fc80d6936e5c97803e12cd8638c9f207d525a598"
