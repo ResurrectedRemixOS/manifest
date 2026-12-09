@@ -246,7 +246,7 @@
                   upstream="refs/heads/lineage-24.0-caf-sm8850" dest-branch="refs/heads/lineage-24.0-caf-sm8850" />
   <extend-project name="LineageOS/android_vendor_qcom_opensource_audioreach-graphservices" path="hardware/qcom-caf/sm8850/audio/graphservices" revision="80098a6384e3447fdf2dfb3bec0e9c61b950f42b"
                   upstream="refs/heads/lineage-24.0-caf-sm8850" dest-branch="refs/heads/lineage-24.0-caf-sm8850" />
-  <extend-project name="LineageOS/android_vendor_qcom_opensource_arpal-lx" path="hardware/qcom-caf/sm8850/audio/pal" revision="f75d1c5fa09e4ed507670fda90a5d6ac082f4dfd"
+  <extend-project name="LineageOS/android_vendor_qcom_opensource_arpal-lx" path="hardware/qcom-caf/sm8850/audio/pal" revision="591c4a1e9170aa3a2752c51529432ece128ab569"
                   upstream="refs/heads/lineage-24.0-caf-sm8850" dest-branch="refs/heads/lineage-24.0-caf-sm8850" />
   <extend-project name="LineageOS/android_hardware_qcom_audio-ar" path="hardware/qcom-caf/sm8850/audio/primary-hal" revision="adc0fb9abe4add0b5b9a202ec36c21668da796c6"
                   upstream="refs/heads/lineage-24.0-caf-sm8850" dest-branch="refs/heads/lineage-24.0-caf-sm8850" />
