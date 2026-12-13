@@ -37,6 +37,7 @@
   <remove-project name="LineageOS/android_lineage-sdk" path="lineage-sdk" />
   <remove-project name="LineageOS/scripts" path="lineage/scripts" />
   <remove-project name="LineageOS/android_system_media" path="system/media" />
+  <remove-project name="LineageOS/android_system_security" path="system/security" />
   <remove-project name="LineageOS/android_system_sepolicy" path="system/sepolicy" />
   <remove-project name="platform/system/tools/aidl" path="system/tools/aidl" />
   <remove-project name="LineageOS/android_tools_extract-utils" path="tools/extract-utils" />
@@ -93,6 +94,7 @@
   <project name="lineage-sdk" path="lineage-sdk" remote="rr" />
   <project name="lineage_scripts" path="lineage/scripts" remote="rr" groups="tools" />
   <project name="system_media" path="system/media" remote="rr" groups="pdk" />
+  <project name="system_security" path="system/security" remote="rr" groups="pdk" />
   <project name="system_sepolicy" path="system/sepolicy" remote="rr" groups="pdk" />
   <project name="system_tools_aidl" path="system/tools/aidl" remote="rr" groups="pdk" />
   <project name="tools_extract-utils" path="tools/extract-utils" remote="rr" />

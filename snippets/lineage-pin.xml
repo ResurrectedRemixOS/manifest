@@ -472,8 +472,6 @@
                   upstream="refs/heads/lineage-24.0" dest-branch="refs/heads/lineage-24.0" />
   <extend-project name="LineageOS/android_system_netd" path="system/netd" revision="fb7e47052620fd1139522e2b3d1343c8680f7c0f"
                   upstream="refs/heads/lineage-24.0" dest-branch="refs/heads/lineage-24.0" />
-  <extend-project name="LineageOS/android_system_security" path="system/security" revision="123cc4af487922618cd99f28d05736e47eba7b00"
-                  upstream="refs/heads/lineage-24.0" dest-branch="refs/heads/lineage-24.0" />
   <extend-project name="LineageOS/android_system_update_engine" path="system/update_engine" revision="b12fb307bb2f96c06370d143e38c3630f14044e0"
                   upstream="refs/heads/lineage-24.0" dest-branch="refs/heads/lineage-24.0" />
   <extend-project name="LineageOS/android_system_usb" path="system/usb" revision="2c8cc049b8d42dee64c361e0d1f27ca051f2d1be"
