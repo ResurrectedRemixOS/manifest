@@ -450,8 +450,6 @@
                   upstream="refs/heads/lineage-24.0" dest-branch="refs/heads/lineage-24.0" />
   <extend-project name="LineageOS/android_system_chre" path="system/chre" revision="a0edaf6836e32fb54a077c068cfd472f2cc1fca5"
                   upstream="refs/heads/lineage-24.0" dest-branch="refs/heads/lineage-24.0" />
-  <extend-project name="LineageOS/android_system_core" path="system/core" revision="65d661b1a536701e8b118be4e9728d7b5ca727c9"
-                  upstream="refs/heads/lineage-24.0" dest-branch="refs/heads/lineage-24.0" />
   <extend-project name="LineageOS/android_system_extras" path="system/extras" revision="378b92d7f4511cb3f23a34fecc694b9704530374"
                   upstream="refs/heads/lineage-24.0" dest-branch="refs/heads/lineage-24.0" />
   <extend-project name="LineageOS/android_system_fs_fs_mgr" path="system/fs/fs_mgr" revision="b1dd5c6ccee0aa3019020925204ed72942a822be"

@@ -36,6 +36,7 @@
   <remove-project name="LineageOS/android_hardware_lineage_compat" path="hardware/lineage/compat" />
   <remove-project name="LineageOS/android_lineage-sdk" path="lineage-sdk" />
   <remove-project name="LineageOS/scripts" path="lineage/scripts" />
+  <remove-project name="LineageOS/android_system_core" path="system/core" />
   <remove-project name="LineageOS/android_system_media" path="system/media" />
   <remove-project name="LineageOS/android_system_security" path="system/security" />
   <remove-project name="LineageOS/android_system_sepolicy" path="system/sepolicy" />
@@ -93,6 +94,7 @@
   <project name="hardware_lineage_compat" path="hardware/lineage/compat" remote="rr" />
   <project name="lineage-sdk" path="lineage-sdk" remote="rr" />
   <project name="lineage_scripts" path="lineage/scripts" remote="rr" groups="tools" />
+  <project name="system_core" path="system/core" remote="rr" groups="pdk" />
   <project name="system_media" path="system/media" remote="rr" groups="pdk" />
   <project name="system_security" path="system/security" remote="rr" groups="pdk" />
   <project name="system_sepolicy" path="system/sepolicy" remote="rr" groups="pdk" />
