@@ -175,6 +175,10 @@
   <!-- salami: sm8550-common lists it as a Soong namespace. -->
   <project name="LineageOS/android_hardware_pixelworks_interfaces" path="hardware/pixelworks/interfaces" />
 
+  <!-- From Lunaris, with authors kept. vendor/rr ships both on phones. -->
+  <project name="packages_apps_AppLocker" path="packages/apps/AppLocker" remote="rr" />
+  <project name="packages_apps_Sandbox" path="packages/apps/Sandbox" remote="rr" />
+
   <!-- From VoltageOS, unchanged. Mirrored so a VoltageOS update can't break Launcher3. -->
   <project name="packages_apps_LMOFreeform" path="packages/apps/LMOFreeform" remote="rr" />
 
