@@ -342,8 +342,6 @@
                   upstream="refs/heads/lineage-24.0" dest-branch="refs/heads/lineage-24.0" />
   <extend-project name="LineageOS/android_packages_apps_Profiles" path="packages/apps/Profiles" revision="ccdf31e57ee92f0d482fd2e8e2fede8871ca32d1"
                   upstream="refs/heads/lineage-24.0" dest-branch="refs/heads/lineage-24.0" />
-  <extend-project name="LineageOS/android_packages_apps_Recorder" path="packages/apps/Recorder" revision="28c19e7e57839cb28c924b2bea9f34846966e6ca"
-                  upstream="refs/heads/lineage-24.0" dest-branch="refs/heads/lineage-24.0" />
   <extend-project name="LineageOS/android_packages_apps_Seedvault" path="packages/apps/Seedvault" revision="cd6ab3fa1631d8c230b16a66239faca1e370b27e"
                   upstream="refs/heads/lineage-24.0" dest-branch="refs/heads/lineage-24.0" />
   <extend-project name="LineageOS/android_packages_apps_SettingsIntelligence" path="packages/apps/SettingsIntelligence" revision="cd1325fdb721479d6936b3b045a13107584fd134"

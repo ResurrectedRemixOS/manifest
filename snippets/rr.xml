@@ -56,6 +56,7 @@
   <remove-project name="LineageOS/android_packages_apps_Dialer" path="packages/apps/Dialer" />
   <remove-project name="LineageOS/android_packages_apps_Launcher3" path="packages/apps/Launcher3" />
   <remove-project name="LineageOS/android_packages_apps_LineageParts" path="packages/apps/LineageParts" />
+  <remove-project name="LineageOS/android_packages_apps_Recorder" path="packages/apps/Recorder" />
   <remove-project name="LineageOS/android_packages_apps_Settings" path="packages/apps/Settings" />
   <remove-project name="LineageOS/android_packages_apps_SetupWizard" path="packages/apps/SetupWizard" />
   <remove-project name="LineageOS/android_packages_apps_Updater" path="packages/apps/Updater" />
@@ -150,6 +151,7 @@
   <project name="packages_apps_Launcher3" path="packages/apps/Launcher3" remote="rr"
            groups="pdk-fs,sysui-studio,pdk-cw-tvc" />
   <project name="packages_apps_LineageParts" path="packages/apps/LineageParts" remote="rr" />
+  <project name="packages_apps_Recorder" path="packages/apps/Recorder" remote="rr" />
   <project name="packages_apps_Settings" path="packages/apps/Settings" remote="rr"
            groups="pdk-fs,pdk-cw-tvc,sysui-studio" />
   <project name="packages_apps_SetupWizard" path="packages/apps/SetupWizard" remote="rr" />
